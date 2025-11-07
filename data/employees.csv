@@ -1,0 +1,5 @@
+EmployeeID,Name,Role,Department,BasicSalary,Allowance,TotalLeave,BalanceLeave
+E001,Princy Soni,HR Manager,HR,45000,5000,24,20
+E002,Raj Verma,Data Analyst,IT,35000,3000,24,22
+E003,Neha Patel,Software Engineer,IT,40000,4000,24,21
+E004,Amit Shah,Marketing Lead,Sales,38000,3500,24,23

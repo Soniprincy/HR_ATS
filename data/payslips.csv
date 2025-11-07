@@ -1,0 +1,6 @@
+EmployeeID,Name,BasicSalary,Allowance,TotalLeave,BalanceLeave,Month,Total
+E001,Princy Soni,45000,5000,24,20,Oct-25,50000
+E002,Raj Verma,35000,3000,24,22,Oct-25,38000
+E003,Neha Patel,40000,4000,24,21,Oct-25,44000
+E004,Amit Shah,38000,3500,24,23,Oct-25,41500
+E001,Princy Soni,45000,5000,24,20,january,50000

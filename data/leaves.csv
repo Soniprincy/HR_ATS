@@ -1,0 +1,6 @@
+EmployeeID,Name,FromDate,ToDate,Reason,Status
+E001,Princy Soni,2025-11-03,2025-11-05,Personal Work,Approved
+E002,Raj Verma,2025-11-10,2025-11-11,Medical Leave,Pending
+E003,Neha Patel,2025-11-15,2025-11-16,Family Function,Approved
+E004,Amit Shah,2025-11-08,2025-11-09,Travel,Rejected
+E001,Princy Soni,2025-11-07,2025-11-07,sickness,Pending

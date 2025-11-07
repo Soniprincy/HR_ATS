@@ -1,0 +1,9 @@
+EmployeeID,Name,Date,Status
+E001,Princy Soni,2025-11-01,Present
+E002,Raj Verma,2025-11-01,Absent
+E003,Neha Patel,2025-11-01,Present
+E004,Amit Shah,2025-11-01,Present
+E001,Princy Soni,2025-11-02,Present
+E002,Raj Verma,2025-11-02,Present
+E003,Neha Patel,2025-11-02,Present
+E004,Amit Shah,2025-11-02,Absent
